@@ -1,0 +1,33 @@
+body {
+  font-family: "Times New Roman", serif;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 30px auto;
+}
+
+.table th,.table td {
+  border: 2px solid black;    
+  height: 70px;                 
+  padding: 10px 15px;           
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+}
+
+
+.table th {
+  background-color:rgb(47, 201, 188);   
+  color: black;
+}
+
+.table td{
+      background-color:rgb(198, 247, 243)
+}
+
+.table {
+  border: 3px solid black;   
+}
+
